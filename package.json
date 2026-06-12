@@ -1,0 +1,13 @@
+{
+  "name": "genchatclient",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "main": "chat.js",
+  "scripts": {
+    "start": "node chat.js"
+  },
+  "dependencies": {
+    "openai": "^4.67.0"
+  }
+}

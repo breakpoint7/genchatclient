@@ -1,0 +1,6 @@
+{
+  "apiKey": "PUT-YOUR-KEY-HERE",
+  "endpoint": "https://admin-m20uj3y5-canadaeast.services.ai.azure.com/",
+  "deployment": "gpt-4.1",
+  "apiVersion": "2024-10-21"
+}
